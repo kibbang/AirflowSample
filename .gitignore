@@ -7,4 +7,6 @@ logs/
 airflow.db
 airflow.cfg
 __pycache__/
+airflow-webserver.pid
+webserver_config.py
 *.pyc
