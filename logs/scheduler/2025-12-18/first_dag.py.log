@@ -1056,3 +1056,108 @@ airflow.exceptions.SerializationError: Failed to serialize DAG 'first_dag': coul
 [2025-12-18T20:32:34.169+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:32:34.168+0900] {dag.py:3089} INFO - Sync 1 DAGs
 [2025-12-18T20:32:34.193+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:32:34.193+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:32:00+00:00, run_after=2025-12-18 11:33:00+00:00
 [2025-12-18T20:32:34.224+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.094 seconds
+[2025-12-18T20:33:18.781+0900] {processor.py:161} INFO - Started process (PID=113188) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:33:18.784+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:33:18.785+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:33:18.785+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:33:18.803+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:33:18.833+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:33:18.833+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:33:18.861+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:33:18.861+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:33:00+00:00, run_after=2025-12-18 11:34:00+00:00
+[2025-12-18T20:33:18.913+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.139 seconds
+[2025-12-18T20:33:55.884+0900] {processor.py:161} INFO - Started process (PID=116163) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:33:55.885+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:33:55.888+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:33:55.887+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:33:55.897+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:33:55.919+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:33:55.919+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:33:55.940+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:33:55.940+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:33:00+00:00, run_after=2025-12-18 11:34:00+00:00
+[2025-12-18T20:33:55.968+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.092 seconds
+[2025-12-18T20:34:28.576+0900] {processor.py:161} INFO - Started process (PID=116324) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:34:28.578+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:34:28.581+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:34:28.580+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:34:28.591+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:34:28.609+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:34:28.609+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:34:28.630+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:34:28.630+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:34:00+00:00, run_after=2025-12-18 11:35:00+00:00
+[2025-12-18T20:34:28.654+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.086 seconds
+[2025-12-18T20:35:06.480+0900] {processor.py:161} INFO - Started process (PID=116508) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:35:06.482+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:35:06.483+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:35:06.483+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:35:06.493+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:35:06.509+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:35:06.509+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:35:06.529+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:35:06.529+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:35:00+00:00, run_after=2025-12-18 11:36:00+00:00
+[2025-12-18T20:35:06.554+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.080 seconds
+[2025-12-18T20:35:41.932+0900] {processor.py:161} INFO - Started process (PID=116680) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:35:41.933+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:35:41.935+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:35:41.935+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:35:41.947+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:35:41.966+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:35:41.966+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:35:41.987+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:35:41.986+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:35:00+00:00, run_after=2025-12-18 11:36:00+00:00
+[2025-12-18T20:35:42.013+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.098 seconds
+[2025-12-18T20:36:17.049+0900] {processor.py:161} INFO - Started process (PID=116851) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:36:17.050+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:36:17.052+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:36:17.052+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:36:17.062+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:36:17.080+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:36:17.079+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:36:17.099+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:36:17.099+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:36:00+00:00, run_after=2025-12-18 11:37:00+00:00
+[2025-12-18T20:36:17.124+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.083 seconds
+[2025-12-18T20:36:52.673+0900] {processor.py:161} INFO - Started process (PID=117363) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:36:52.675+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:36:52.678+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:36:52.677+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:36:52.692+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:36:52.717+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:36:52.717+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:36:52.758+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:36:52.757+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:36:00+00:00, run_after=2025-12-18 11:37:00+00:00
+[2025-12-18T20:36:52.782+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.125 seconds
+[2025-12-18T20:37:27.876+0900] {processor.py:161} INFO - Started process (PID=117537) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:37:27.878+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:37:27.881+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:37:27.881+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:37:27.895+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:37:27.912+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:37:27.911+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:37:27.932+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:37:27.932+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:37:00+00:00, run_after=2025-12-18 11:38:00+00:00
+[2025-12-18T20:37:27.961+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.100 seconds
+[2025-12-18T20:37:59.025+0900] {processor.py:161} INFO - Started process (PID=117691) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:37:59.026+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:37:59.030+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:37:59.029+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:37:59.040+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:37:59.058+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:37:59.057+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:37:59.077+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:37:59.077+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:37:00+00:00, run_after=2025-12-18 11:38:00+00:00
+[2025-12-18T20:37:59.105+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.094 seconds
+[2025-12-18T20:38:33.722+0900] {processor.py:161} INFO - Started process (PID=122673) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:38:33.725+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:38:33.727+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:38:33.726+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:38:33.736+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:38:33.755+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:38:33.754+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:38:33.776+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:38:33.776+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:38:00+00:00, run_after=2025-12-18 11:39:00+00:00
+[2025-12-18T20:38:33.831+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.117 seconds
+[2025-12-18T20:39:14.972+0900] {processor.py:161} INFO - Started process (PID=122880) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:39:14.973+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:39:14.975+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:39:14.975+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:39:14.985+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:39:15.003+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:39:15.003+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:39:15.025+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:39:15.025+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:39:00+00:00, run_after=2025-12-18 11:40:00+00:00
+[2025-12-18T20:39:15.059+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.095 seconds
+[2025-12-18T20:39:48.436+0900] {processor.py:161} INFO - Started process (PID=128619) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:39:48.437+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:39:48.439+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:39:48.439+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:39:48.449+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:39:48.467+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:39:48.466+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:39:48.489+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:39:48.489+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:39:00+00:00, run_after=2025-12-18 11:40:00+00:00
+[2025-12-18T20:39:48.514+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.086 seconds
+[2025-12-18T20:40:23.941+0900] {processor.py:161} INFO - Started process (PID=137607) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:40:23.943+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:40:23.945+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:40:23.944+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:40:23.955+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:40:23.972+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:40:23.972+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:40:23.993+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:40:23.992+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:40:00+00:00, run_after=2025-12-18 11:41:00+00:00
+[2025-12-18T20:40:24.019+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.085 seconds
+[2025-12-18T20:41:00.701+0900] {processor.py:161} INFO - Started process (PID=137862) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:41:00.702+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:41:00.704+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:41:00.704+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:41:00.714+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:41:00.733+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:41:00.733+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:41:00.756+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:41:00.756+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:40:00+00:00, run_after=2025-12-18 11:41:00+00:00
+[2025-12-18T20:41:00.789+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.096 seconds
+[2025-12-18T20:41:34.526+0900] {processor.py:161} INFO - Started process (PID=138110) to work on /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:41:34.527+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/dags/first_dag.py for tasks to queue
+[2025-12-18T20:41:34.529+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:41:34.529+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:41:34.539+0900] {processor.py:840} INFO - DAG(s) 'first_dag' retrieved from /home/msg/study/airflow/dags/first_dag.py
+[2025-12-18T20:41:34.557+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:41:34.557+0900] {dag.py:3089} INFO - Sync 1 DAGs
+[2025-12-18T20:41:34.579+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:41:34.579+0900] {dag.py:3947} INFO - Setting next_dagrun for first_dag to 2025-12-18 11:41:00+00:00, run_after=2025-12-18 11:42:00+00:00
+[2025-12-18T20:41:34.608+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/dags/first_dag.py took 0.089 seconds

@@ -1,0 +1,9 @@
+# virtualenv
+venv/
+.venv/
+
+# airflow
+logs/
+airflow.db
+__pycache__/
+*.pyc
