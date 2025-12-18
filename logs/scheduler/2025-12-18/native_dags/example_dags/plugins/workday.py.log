@@ -856,3 +856,69 @@
 [2025-12-18T20:41:39.383+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:41:39.382+0900] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
 [2025-12-18T20:41:39.383+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
 [2025-12-18T20:41:39.397+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.041 seconds
+[2025-12-18T20:42:24.216+0900] {processor.py:161} INFO - Started process (PID=138598) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:42:24.225+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-12-18T20:42:24.227+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:42:24.226+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:42:24.231+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:42:24.230+0900] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2025-12-18T20:42:24.231+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:42:24.246+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.039 seconds
+[2025-12-18T20:43:30.131+0900] {processor.py:161} INFO - Started process (PID=143743) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:43:30.133+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-12-18T20:43:30.136+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:43:30.135+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:43:30.142+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:43:30.141+0900] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2025-12-18T20:43:30.142+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:43:30.157+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.040 seconds
+[2025-12-18T20:44:39.654+0900] {processor.py:161} INFO - Started process (PID=145213) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:44:39.655+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-12-18T20:44:39.658+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:44:39.657+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:44:39.662+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:44:39.662+0900] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2025-12-18T20:44:39.662+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:44:39.678+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.042 seconds
+[2025-12-18T20:45:23.640+0900] {processor.py:161} INFO - Started process (PID=145812) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:45:23.643+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-12-18T20:45:23.645+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:45:23.645+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:45:23.649+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:45:23.649+0900] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2025-12-18T20:45:23.649+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:45:23.663+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.031 seconds
+[2025-12-18T20:46:30.926+0900] {processor.py:161} INFO - Started process (PID=146602) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:46:30.930+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-12-18T20:46:30.933+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:46:30.932+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:46:30.937+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:46:30.936+0900] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2025-12-18T20:46:30.937+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:46:30.950+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.034 seconds
+[2025-12-18T20:47:39.703+0900] {processor.py:161} INFO - Started process (PID=147204) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:47:39.706+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-12-18T20:47:39.708+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:47:39.708+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:47:39.712+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:47:39.712+0900] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2025-12-18T20:47:39.712+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:47:39.725+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.031 seconds
+[2025-12-18T20:48:42.387+0900] {processor.py:161} INFO - Started process (PID=150031) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:48:42.389+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-12-18T20:48:42.391+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:48:42.391+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:48:42.396+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:48:42.396+0900] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2025-12-18T20:48:42.397+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:48:42.414+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.045 seconds
+[2025-12-18T20:49:26.373+0900] {processor.py:161} INFO - Started process (PID=151753) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:49:26.374+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-12-18T20:49:26.376+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:49:26.376+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:49:26.380+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:49:26.380+0900] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2025-12-18T20:49:26.381+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:49:26.396+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.031 seconds
+[2025-12-18T20:50:33.303+0900] {processor.py:161} INFO - Started process (PID=152155) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:50:33.305+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-12-18T20:50:33.307+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:50:33.307+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:50:33.311+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:50:33.311+0900] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2025-12-18T20:50:33.312+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:50:33.326+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.033 seconds
+[2025-12-18T20:51:39.628+0900] {processor.py:161} INFO - Started process (PID=153018) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:51:39.631+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-12-18T20:51:39.633+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:51:39.633+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:51:39.639+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:51:39.639+0900] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2025-12-18T20:51:39.640+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:51:39.656+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.042 seconds
+[2025-12-18T20:52:23.412+0900] {processor.py:161} INFO - Started process (PID=153635) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:52:23.415+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py for tasks to queue
+[2025-12-18T20:52:23.418+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:52:23.417+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:52:23.423+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:52:23.423+0900] {workday.py:41} WARNING - Could not import pandas. Holidays will not be considered.
+[2025-12-18T20:52:23.423+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py
+[2025-12-18T20:52:23.438+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/plugins/workday.py took 0.040 seconds

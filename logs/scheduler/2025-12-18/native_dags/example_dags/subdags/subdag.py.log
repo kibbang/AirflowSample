@@ -733,3 +733,58 @@
 [2025-12-18T20:41:15.203+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:41:15.202+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
 [2025-12-18T20:41:15.206+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
 [2025-12-18T20:41:15.221+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.043 seconds
+[2025-12-18T20:42:20.813+0900] {processor.py:161} INFO - Started process (PID=138580) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:42:20.815+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-12-18T20:42:20.817+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:42:20.817+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:42:20.821+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:42:20.839+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.043 seconds
+[2025-12-18T20:43:27.152+0900] {processor.py:161} INFO - Started process (PID=142813) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:43:27.153+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-12-18T20:43:27.155+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:43:27.154+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:43:27.158+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:43:27.171+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.027 seconds
+[2025-12-18T20:44:36.180+0900] {processor.py:161} INFO - Started process (PID=145120) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:44:36.182+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-12-18T20:44:36.184+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:44:36.184+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:44:36.187+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:44:36.200+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.028 seconds
+[2025-12-18T20:45:20.194+0900] {processor.py:161} INFO - Started process (PID=145795) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:45:20.195+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-12-18T20:45:20.197+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:45:20.197+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:45:20.201+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:45:20.214+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.028 seconds
+[2025-12-18T20:46:27.809+0900] {processor.py:161} INFO - Started process (PID=146511) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:46:27.811+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-12-18T20:46:27.814+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:46:27.813+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:46:27.818+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:46:27.836+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.040 seconds
+[2025-12-18T20:47:36.262+0900] {processor.py:161} INFO - Started process (PID=147188) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:47:36.264+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-12-18T20:47:36.266+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:47:36.266+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:47:36.269+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:47:36.282+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.034 seconds
+[2025-12-18T20:48:19.269+0900] {processor.py:161} INFO - Started process (PID=149836) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:48:19.270+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-12-18T20:48:19.273+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:48:19.272+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:48:19.275+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:48:19.288+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.026 seconds
+[2025-12-18T20:49:23.793+0900] {processor.py:161} INFO - Started process (PID=151738) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:49:23.795+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-12-18T20:49:23.798+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:49:23.798+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:49:23.803+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:49:23.819+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.033 seconds
+[2025-12-18T20:50:29.754+0900] {processor.py:161} INFO - Started process (PID=152139) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:50:29.756+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-12-18T20:50:29.758+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:50:29.758+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:50:29.762+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:50:29.778+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.038 seconds
+[2025-12-18T20:51:13.175+0900] {processor.py:161} INFO - Started process (PID=152430) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:51:13.177+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-12-18T20:51:13.180+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:51:13.179+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:51:13.185+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:51:13.199+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.036 seconds
+[2025-12-18T20:52:19.928+0900] {processor.py:161} INFO - Started process (PID=153619) to work on /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:52:19.931+0900] {processor.py:830} INFO - Processing file /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py for tasks to queue
+[2025-12-18T20:52:19.933+0900] {logging_mixin.py:188} INFO - [2025-12-18T20:52:19.933+0900] {dagbag.py:545} INFO - Filling up the DagBag from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:52:19.936+0900] {processor.py:842} WARNING - No viable dags retrieved from /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py
+[2025-12-18T20:52:19.949+0900] {processor.py:183} INFO - Processing /home/msg/study/airflow/venv/lib/python3.10/site-packages/airflow/example_dags/subdags/subdag.py took 0.028 seconds
