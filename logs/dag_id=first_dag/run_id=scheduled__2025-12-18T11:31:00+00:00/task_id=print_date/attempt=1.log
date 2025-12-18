@@ -1,0 +1,18 @@
+[2025-12-18T20:32:03.405+0900] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-12-18T20:32:03.420+0900] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: first_dag.print_date scheduled__2025-12-18T11:31:00+00:00 [queued]>
+[2025-12-18T20:32:03.427+0900] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: first_dag.print_date scheduled__2025-12-18T11:31:00+00:00 [queued]>
+[2025-12-18T20:32:03.427+0900] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2025-12-18T20:32:03.444+0900] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): print_date> on 2025-12-18 11:31:00+00:00
+[2025-12-18T20:32:03.446+0900] {standard_task_runner.py:64} INFO - Started process 105894 to run task
+[2025-12-18T20:32:03.453+0900] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'first_dag', 'print_date', 'scheduled__2025-12-18T11:31:00+00:00', '--job-id', '269', '--raw', '--subdir', 'DAGS_FOLDER/first_dag.py', '--cfg-path', '/tmp/tmpszoax6vg']
+[2025-12-18T20:32:03.453+0900] {standard_task_runner.py:91} INFO - Job 269: Subtask print_date
+[2025-12-18T20:32:03.509+0900] {task_command.py:426} INFO - Running <TaskInstance: first_dag.print_date scheduled__2025-12-18T11:31:00+00:00 [running]> on host DEV-I5-7500-01.localdomain
+[2025-12-18T20:32:03.597+0900] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='first_dag' AIRFLOW_CTX_TASK_ID='print_date' AIRFLOW_CTX_EXECUTION_DATE='2025-12-18T11:31:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-12-18T11:31:00+00:00'
+[2025-12-18T20:32:03.599+0900] {taskinstance.py:430} INFO - ::endgroup::
+[2025-12-18T20:32:03.600+0900] {logging_mixin.py:188} INFO - logical date: 2025-12-18 11:31:00+00:00
+[2025-12-18T20:32:03.600+0900] {python.py:237} INFO - Done. Returned value was: None
+[2025-12-18T20:32:03.600+0900] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-12-18T20:32:03.605+0900] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=first_dag, task_id=print_date, run_id=scheduled__2025-12-18T11:31:00+00:00, execution_date=20251218T113100, start_date=20251218T113203, end_date=20251218T113203
+[2025-12-18T20:32:03.624+0900] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2025-12-18T20:32:03.644+0900] {taskinstance.py:3503} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-12-18T20:32:03.654+0900] {local_task_job_runner.py:222} INFO - ::endgroup::
